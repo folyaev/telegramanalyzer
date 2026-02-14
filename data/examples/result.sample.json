@@ -1,0 +1,25 @@
+{
+  "chats": {
+    "list": [
+      {
+        "name": "Sample Chat",
+        "messages": [
+          {
+            "id": 1,
+            "type": "message",
+            "date": "2024-01-01T10:00:00",
+            "from": "Example User",
+            "text": "Пример сообщения"
+          },
+          {
+            "id": 2,
+            "type": "message",
+            "date": "2024-01-01T10:05:00",
+            "from": "Another User",
+            "text": "Sample message in English"
+          }
+        ]
+      }
+    ]
+  }
+}

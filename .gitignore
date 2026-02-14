@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+.env
+.DS_Store
+
+# Local data (keep directories only)
+data/input/*
+data/output/*
+!data/input/.gitkeep
+!data/output/.gitkeep
+
+# Legacy artifacts in repo root
+result.json
+output_vancho_messages.json
+popular_words_300000.json
+words_list.txt
+russian_words.txt
+english_words.txt
+ru_rhyme_groups.txt
+ru_no_rhymes.txt
+english_rhyme_groups.txt
+en_no_rhymes.txt
+telegram_rhyme_analyzer.zip
